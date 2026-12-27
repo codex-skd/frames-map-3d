@@ -1,0 +1,22 @@
+Frames Map 3D
+Copyright (c) 2026 Stalking Dragons
+
+This program is free software: you may use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of it, subject to the MIT License.
+See the LICENSE file for the full text.
+
+------------------------------------------------------------------------------
+Upstream work
+------------------------------------------------------------------------------
+
+Frames Map 3D is a derivative work (a Fabric-to-NeoForge port) of:
+
+    3D Maps
+    by rainbowtwister7777
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/d-maps
+
+The MIT License (see LICENSE) covers this port. The original mod has its own terms,
+set by its author on the page above.
+
+Ported from 3D Maps v0.8.2 (targeting Fabric on a newer Minecraft release) to
+NeoForge 21.1.249 / Minecraft 1.21.1.
