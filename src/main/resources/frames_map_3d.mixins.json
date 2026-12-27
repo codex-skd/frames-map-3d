@@ -1,0 +1,19 @@
+{
+    "required": true,
+    "minVersion": "0.8.5",
+    "package": "com.skd.framesmap3d.mixin",
+    "compatibilityLevel": "JAVA_25",
+    "mixins": [
+        "ItemFrameMixin",
+        "MapItemMixin"
+    ],
+    "client": [
+        "client.ItemFrameRendererMixin",
+        "client.MapRendererMixin",
+        "client.OptionsScreenMixin",
+        "client.RenderPipelinesInvoker"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

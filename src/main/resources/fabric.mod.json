@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "frames_map_3d",
+	"version": "${version}",
+	"name": "Frames Map 3D",
+	"description": "Renders Minecraft maps in three dimensions inside item frames.",
+	"authors": ["Stalking Dragons"],
+	"contributors": ["rainbowtwister7777 - original 3D Maps author (fork/port), see NOTICE"],
+	"license": "MIT",
+	"icon": "frames_map_3d.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["com.skd.framesmap3d.FramesMap3D"],
+		"client": ["com.skd.framesmap3d.FramesMap3DClient"]
+	},
+	"mixins": ["frames_map_3d.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
